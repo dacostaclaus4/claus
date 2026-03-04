@@ -1,0 +1,133 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.header-fauna {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #008080; /* Substituindo o aqua por um tom mais profissional */
+    color: white;
+}
+footer div{
+    background-color: antiquewhite;
+    text-align: center;
+    height: 100px;
+    padding: 30px;
+    margin-top: 50px;
+}
+
+/* Organização do Grid */
+.grid-animais {
+    display: grid;
+    /* Cria colunas automáticas de no mínimo 300px */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+/* Estilo do Card */
+.card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(6, 175, 71, 0.628);
+    display: flex;
+    flex-direction: column;
+}
+
+.ani-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; /* Faz a imagem preencher o espaço sem distorcer */
+}
+
+.info {
+    padding: 20px;
+    flex-grow: 1;
+}
+
+.info p {
+    font-size: 0.95rem;
+}
+
+/* Efeito ao passar o rato */
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+@media screen and (max-width: 992px) {
+    .container {
+        margin: 20px auto; /* Reduz a margem superior em tablets */
+        padding: 0 15px;
+    }
+
+    .header-fauna {
+        padding: 30px 15px;
+    }
+}
+
+/* TELEMÓVEIS (Até 768px) */
+@media screen and (max-width: 768px) {
+    .grid-animais {
+        /* Diminuímos o minmax para 250px para evitar que um card fique 
+           sozinho e gigante em ecrãs de telemóveis médios */
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+        gap: 15px;
+    }
+
+    .ani-img {
+        height: 200px; /* Reduz um pouco a altura da imagem para poupar espaço vertical */
+    }
+
+    .info {
+        padding: 15px;
+    }
+
+    .info p {
+        font-size: 0.9rem; /* Texto ligeiramente menor para melhor leitura no telemóvel */
+    }
+    
+    /* Desativa o efeito hover em telemóveis (pois não há rato) */
+    .card:hover {
+        transform: none;
+    }
+    footer div {
+        height: auto;
+        padding: 20px;
+        width: auto;
+    }
+}
+
+/* SMARTPHONES PEQUENOS (Até 480px) */
+@media screen and (max-width: 480px) {
+    .grid-animais {
+        /* Em ecrãs muito pequenos, forçamos 1 coluna total */
+        grid-template-columns: 1fr;
+    }
+    
+    .navbar-brand h1 {
+        font-size: 1.4rem; /* Ajusta o título do menu se ficar muito grande */
+    }
+    footer div {
+        height: auto;
+        padding: 20px;
+        width: auto;
+    }
+}
+
+

@@ -1,0 +1,123 @@
+.container{
+    width: 1120px;
+    height: auto;
+    padding-left: 13%;
+}
+.species-card {
+    display: flex;
+    gap: 30px;
+    background-color: rgb(13, 179, 57);
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 12px;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* Inverte a ordem da imagem e texto no segundo card para dinamismo */
+.species-card.invert {
+    flex-direction: row-reverse;
+}
+
+.species-image {
+    flex: 1;
+    min-width: 300px;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+}
+.species-image img{
+    width: 100%;
+    height: 100%;
+}
+
+.species-info {
+    flex: 1.5;
+}
+
+.species-info h2 {
+    color: #c0392b;
+    margin-bottom: 15px;
+}
+footer div{
+    background-color: antiquewhite;
+    text-align: center;
+    height: 100px;
+    padding: 30px;
+    margin-top: 50px;
+}
+/* AJUSTE GERAL PARA PC (Removendo larguras fixas perigosas) */
+@media screen and (max-width: 1200px) {
+    .container {
+        width: 90%; 
+        padding-left: 0;
+        margin: 0 auto;
+    }
+}
+
+/* TABLETS (Até 992px) */
+@media screen and (max-width: 992px) {
+    .species-image {
+        min-width: 250px; /* Reduz a largura mínima da imagem */
+    }
+    
+    .species-info h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* TELEMÓVEIS (Até 768px) */
+@media screen and (max-width: 768px) {
+    /* Faz os cards ocuparem a largura toda e empilharem */
+    .species-card, 
+    .species-card.invert {
+        flex-direction: column; /* Força a imagem em cima do texto em ambos */
+        text-align: center;
+        gap: 20px;
+    }
+
+    .species-image {
+        width: 100%;
+        min-width: 100%; /* Ocupa a largura total do card */
+        height: auto;
+    }
+
+    .species-image img {
+        height: 200px; /* Altura fixa para manter as fotos uniformes no telemóvel */
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .intro-box {
+        padding: 20px;
+        font-size: 0.95rem;
+    }
+    
+    .species-info {
+        padding: 10px;
+    }
+    footer div {
+        height: auto;
+        padding: 20px;
+        width: auto;
+    }
+}
+
+/* ECRÃS MUITO PEQUENOS (Até 480px) */
+@media screen and (max-width: 480px) {
+    .container {
+        width: 95%;
+    }
+
+    .species-card {
+        padding: 10px;
+    }
+    footer div {
+        height: auto;
+        padding: 20px;
+        width: auto;
+    }
+}
+

@@ -1,0 +1,23 @@
+.ani_tamanho{
+    width: 200px;
+    height: 200px;
+}
+.rote{
+    width: 1300px;
+    height: auto;
+}
+.conteudo{
+    width: 1000px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+.conteudo, .box{
+    width: 500px;
+    height: 500px;
+    background-color: aqua;
+    gap: 5px;
+}
+
+
+
+

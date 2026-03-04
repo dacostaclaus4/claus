@@ -1,0 +1,44 @@
+.principal{
+    width: 1120px;
+    height: auto;
+    padding-left: 13%;
+}
+.species-card {
+    display: flex;
+    gap: 30px;
+    background-color: rgb(13, 179, 57);
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 12px;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* Inverte a ordem da imagem e texto no segundo card para dinamismo */
+.species-card.invert {
+    flex-direction: row-reverse;
+}
+
+.species-image {
+    flex: 1;
+    min-width: 300px;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+}
+.species-image img{
+    width: 100%;
+    height: 100%;
+}
+
+.species-info {
+    flex: 1.5;
+}
+
+.species-info h2 {
+    color: #c0392b;
+    margin-bottom: 15px;
+}
+

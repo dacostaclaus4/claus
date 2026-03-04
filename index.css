@@ -1,0 +1,115 @@
+main{
+    font-family: arial, sans-serif;
+    margin-left: 15%;
+    margin-right: 15%;
+}
+main .ima-int{
+    width: 100%;
+    padding-bottom: 20px;
+}
+main h1, h2{
+    text-transform: uppercase;
+    font-size: 24px;
+    color: #333;
+}
+body{
+    background-color: aqua;
+}
+.klash{
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    border: 5px solid;
+    background-color: bisque;
+    margin-top: 20px;
+}
+.klash div, .klash p{
+    flex: 1;
+}
+#last-box{
+    background-color: blue;
+    color: white;
+    padding: 30px;
+    margin-top: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+#last-box p{
+    line-height: 1.5;
+    width: 70%;
+    margin: 0 auto;
+}
+
+footer div{
+    background-color: antiquewhite;
+    text-align: center;
+    height: 100px;
+    padding: 30px;
+    margin-top: 50px;
+}
+/* TABLETS (Até 992px) */
+@media screen and (max-width: 992px) {
+    main {
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+
+    .klash {
+        padding: 20px;
+        gap: 20px;
+    }
+
+    #last-box p {
+        width: 90%;
+    }
+}
+
+/* TELEMÓVEIS (Até 768px) */
+@media screen and (max-width: 768px) {
+    /* Faz os artigos empilharem verticalmente em vez de ficarem lado a lado */
+    .klash {
+        flex-direction: column; 
+        text-align: center;
+    }
+
+    /* Ajusta as imagens dentro dos cards para não estourarem */
+    .klash img {
+        width: 100%;
+        max-width: 400px; /* Evita que a imagem fique gigante no telemóvel */
+        height: auto;
+        order: -1; /* Coloca a imagem acima do texto no telemóvel */
+    }
+
+    main h1, h2 {
+        font-size: 20px;
+    }
+
+    #last-box {
+        padding: 20px;
+    }
+
+    #last-box p {
+        width: 100%;
+    }
+    
+    /* Ajuste para o rodapé em telas pequenas */
+    footer div {
+        height: auto;
+        padding: 20px;
+        width: auto;
+    }
+}
+
+/* AJUSTE EXTRA PARA TELAS MUITO PEQUENAS (Até 480px) */
+@media screen and (max-width: 480px) {
+    main {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+    
+    .navbar-brand h1 {
+        font-size: 1.2rem;
+    }
+}

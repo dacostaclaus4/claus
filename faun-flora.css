@@ -1,0 +1,138 @@
+main{
+    font-family: arial, sans-serif;
+    margin-left: 15%;
+    margin-right: 15%;
+}
+main .ima-int{
+    width: 100%;
+    height: 250px;
+    padding-bottom: 20px;
+}
+main h1, h2{
+    text-transform: uppercase;
+    font-size: 24px;
+    color: #333;
+}
+.klash{
+    padding-bottom: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 40px;
+    border-radius: 15px;
+    background-color: bisque;
+    padding: 20px;
+}
+.klash div, .klash p{
+    flex: 1;
+}
+#image{
+    height: 300px;
+    width: 300px;
+}
+.species-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.species-card {
+    background: rgb(186, 5, 5);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+    border-bottom: 4px solid var(--accent-orange);
+}
+.image2{
+    width: 100%;
+    height: 300px;
+}
+h3{
+    text-align: center;
+}
+footer div{
+    background-color: antiquewhite;
+    text-align: center;
+    height: 100px;
+    padding: 30px;
+    margin-top: 50px;
+}
+/* TABLETS (Até 992px) */
+@media screen and (max-width: 992px) {
+    main {
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+
+    .klash {
+        gap: 20px;
+    }
+
+    /* Ajusta o tamanho da imagem de destaque para não ocupar muito espaço vertical */
+    #image {
+        width: 250px;
+        height: auto;
+    }
+}
+
+/* TELEMÓVEIS (Até 768px) */
+@media screen and (max-width: 768px) {
+    /* Ajuste do cabeçalho principal */
+    main .ima-int {
+        height: 180px; /* Reduz a altura da imagem de topo no telemóvel */
+        object-fit: cover;
+    }
+
+    /* Faz a introdução (klash) ficar em coluna */
+    .klash {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+    }
+
+    #image {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        order: -1; /* Imagem aparece antes do texto */
+    }
+
+    /* Ajuste dos Cards de Espécies */
+    .species-grid {
+        grid-template-columns: 1fr; /* Força uma única coluna */
+        gap: 20px;
+    }
+
+    .image2 {
+        height: 200px; /* Reduz a altura das fotos dos animais para não alongar muito o card */
+    }
+
+    main h1, main h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    /* Remove quebras de linha manuais (<br>) do HTML via CSS se necessário */
+    br {
+        display: none;
+    }
+    footer div {
+        height: auto;
+        padding: 20px;
+        width: auto;
+    }
+}
+
+/* AJUSTE PARA ECRÃS MUITO PEQUENOS (Até 480px) */
+@media screen and (max-width: 480px) {
+    main {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .species-card {
+        border-radius: 8px;
+    }
+}
